@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>OpenBattle PRO</title>
+
+<link rel="stylesheet" href="style.css"/>
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+</head>
+<body>
+
+<!-- MENU -->
+<div id="menu">
+    <h1>🎮 OpenBattle PRO</h1>
+
+    <p>کشور خودت را انتخاب کن</p>
+
+    <select id="countrySelect">
+        <option value="blue">Iran (Player)</option>
+        <option value="green">Europe Start</option>
+        <option value="orange">Asia Start</option>
+    </select>
+
+    <button onclick="startGame()">▶ Start Game</button>
+</div>
+
+<!-- GAME -->
+<div id="game">
+    <div id="map"></div>
+</div>
+
+<!-- UI -->
+<div id="ui">
+🪖 Army: <span id="army">1</span> |
+🌍 Territory: <span id="territory">1</span>
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="game.js"></script>
+
+</body>
+</html>
